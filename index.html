@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal — Desenvolvedor criativo apaixonado por tecnologia e design.">
+    <title>Meu Portfólio</title>
+
+    <!---------------------------------------------------------------- Fontes do Google ----------------------------------------------------------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"  rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-------------------------------------------------------------- Brilhos animados de fundo -------------------------------------------------------------->
+    <div class="bg-glow bg-glow--1"></div>
+    <div class="bg-glow bg-glow--2"></div>
+    <div class="bg-glow bg-glow--3"></div>
+
+    <!-------------------------------------------------------------------- Navegação -------------------------------------------------------------------->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">Inicio</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <!-- Botão de alternar tema (claro/escuro) -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">🌙</button>
+        </div>
+    </nav>
+
+    <!-------------------------------------------------------- Seção Hero (Apresentação principal) -------------------------------------------------------->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <img src="./assets/foto.jpg" alt="Avatar" class="hero-avatar" />
+
+            <h1>Olá, eu sou<br><span class="gradient-text">Gabriel Tomiura Ishizawa</span></h1>
+            <p>Desenvolvedor web em formação, focado em criar projetos reais com interfaces organizadas e código limpo. Busco evoluir a cada projeto e aprender constantemente.</p>
+            <div class="hero-buttons">
+                <a href="#projetos" class="btn btn-primary">Ver Projetos ↓</a>
+                <a href="#contato" class="btn btn-outline">Fale Comigo</a>
+            </div>
+            <!-- Ícones sociais do Hero -->
+            <div class="hero-socials">
+                <a href="https://github.com/MRIshizawa" class="hero-social-link" aria-label="GitHub">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+                        alt="GitHub" />
+                </a>
+                <a href="https://www.linkedin.com/in/gabrielishizawa/" class="hero-social-link" aria-label="LinkedIn">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
+                        alt="LinkedIn" />
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!---------------------------------------------------------------- Seção Sobre Mim ---------------------------------------------------------------->
+    <section id="sobre">
+        <div class="section-inner reveal">
+            <div class="section-label">Sobre mim</div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title">Transformando código em<br>projetos reais</h2>
+                    <p>Sou um desenvolvedor em formação, focado em desenvolvimento web e criação de interfaces
+                        funcionais. Busco evoluir constantemente através da prática e da construção de projetos reais.
+                    </p>
+                    <p>Tenho experiência criando aplicações do zero e estou sempre aprimorando minha lógica, organização
+                        e qualidade de código.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">Em evolução</div>
+                        <div class="stat-label">Foco em Desenvolvimento Web</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">Projetos reais</div>
+                        <div class="stat-label">Sites e sistemas próprios</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">Constante</div>
+                        <div class="stat-label">Aprendizado e prática diária</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------------------------------------------------------ Seção Habilidades ------------------------------------------------------------------------>
+    <section id="habilidades">
+        <div class="section-inner reveal">
+            <div class="section-label">Habilidades</div>
+            <h2 class="section-title">Tecnologias que utilizo</h2>
+            <p class="section-desc">Ferramentas que uso no dia a dia para construir projetos e evoluir como
+                desenvolvedor.</p>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Frontend</h3>
+                    <p>Criação de interfaces responsivas, organizadas e com boa experiência para o usuário.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>Lógica & Backend</h3>
+                    <p>Desenvolvimento de lógica, automações e estruturação de aplicações.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🛠️</div>
+                    <h3>Ferramentas</h3>
+                    <p>Organização de código, versionamento e criação de projetos do zero.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------------------------------------------------------ Seção Projetos ------------------------------------------------------------------------>
+    <section id="projetos">
+        <div class="section-inner reveal">
+            <div class="section-label">Projetos</div>
+            <h2 class="section-title">Projetos reais</h2>
+            <p class="section-desc">Aplicações que desenvolvi na prática para evoluir minhas habilidades.</p>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-gradient project-gradient--1">⌚</div>
+                    <div class="project-body">
+                        <div class="project-type">Website</div>
+                        <h3>Chronos Lux</h3>
+                        <p>Site de loja de relógios desenvolvido do zero, com foco em design elegante, estrutura
+                            organizada e experiência do usuário.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Ver projeto →</a>
+                            <a href="#" class="project-link">Código →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-gradient project-gradient--2">🧠</div>
+                    <div class="project-body">
+                        <div class="project-type">Lógica / Python</div>
+                        <h3>Exercícios e Sistemas</h3>
+                        <p>Desenvolvimento de algoritmos e pequenos sistemas para praticar lógica de programação,
+                            estruturas de dados e organização de código.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Ver códigos →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-gradient project-gradient--3">🌐</div>
+                    <div class="project-body">
+                        <div class="project-type">Web</div>
+                        <h3>Projetos Frontend</h3>
+                        <p>Criação de páginas e interfaces responsivas com HTML, CSS e JavaScript, focando em layout,
+                            estilização e usabilidade.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link">Ver projetos →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!------------------------------------------------------------------------ Seção Contato ------------------------------------------------------------------------>
+    <section id="contato">
+        <div class="section-inner reveal">
+            <div class="section-label">Contato</div>
+            <h2 class="section-title">Vamos conversar?</h2>
+            <p class="section-desc">Estou sempre aberto a novos projetos e oportunidades. Entre em contato!</p>
+            <div class="contact-wrapper">
+                <div class="contact-cards">
+                    <a href="https://wa.link/hdgbvi" target="_blank" class="contact-card">
+                        <div class="contact-card-icon">📱</div>
+                        <div class="contact-card-label">Telefone</div>
+                        <div class="contact-card-value">(17) 99266-2687</div>
+                    </a>
+                    <a href="mailto:biel_ishizawa@hotmail.com" class="contact-card">
+                        <div class="contact-card-icon">✉️</div>
+                        <div class="contact-card-label">E-mail</div>
+                        <div class="contact-card-value">biel_ishizawa@hotmail.com</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------------------------------------------------------------ Rodapé ------------------------------------------------------------------------>
+    <footer>
+        <div class="footer-inner">
+            <span class="footer-text">© 2026 Portfolio. Feito com HTML, CSS & JavaScript</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
